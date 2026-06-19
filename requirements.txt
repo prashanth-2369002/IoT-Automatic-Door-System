@@ -1,0 +1,11 @@
+# Backend dependencies (Python 3.9+)
+flask>=3.0.0
+paho-mqtt>=1.6.1
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+flake8>=6.0.0
+
+# Optional: for running Node-RED flow import/export via CLI
+# node-red-admin is npm-based; see scripts/setup.sh

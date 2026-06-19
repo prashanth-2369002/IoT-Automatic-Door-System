@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# MicroPython / Pico W
+*.mpy
+*.uf2
+
+# Credentials (never commit real credentials)
+firmware/config_local.py
+firmware/secrets.py
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Screenshots (keep placeholder, ignore actual files)
+screenshots/*.jpg
+screenshots/*.jpeg
+screenshots/*.png
+!screenshots/banner_placeholder.png
